@@ -255,9 +255,9 @@ header {
 .bubble3 { top: 150px; left: 4%;   --rot: -7deg; animation-delay: -1s; }   
 .bubble4 { top: 130px; left: 42%;  --rot: 6deg;  animation-delay: -3s; }   
 .bubble5 { top: 225px; right: 4%;  --rot: 7deg;  animation-delay: -2s; }   
-.bubble6 { top: 245px; left: 45%;  --rot: 6deg;  animation-delay: -1.5s; } 
+.bubble6 { top: 110px; left: 60%;  --rot: 6deg;  animation-delay: -1.5s; } 
 .bubble7 { top: 12px;  left: 52%;  --rot: -4deg; animation-delay: -3s; }
-.bubble8 { bottom: 60px; left: 15%;   --rot: 5deg;  animation-delay: -4s; }
+.bubble8 { bottom: 100px; left: 15%;   --rot: 5deg;  animation-delay: -4s; }
 
 
 .spark {
