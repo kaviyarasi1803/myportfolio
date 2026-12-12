@@ -249,16 +249,15 @@ header {
     animation: floating 5s ease-in-out infinite;
 }
 
-/* Updated Positions & Tilts matching the image */
-.bubble1 { top: 45px;  left: 16%;  --rot: -6deg; animation-delay: -.5s; }  /* Top-left (Python) */
-.bubble2 { top: 50px;  right: 8%;  --rot: 7deg;  animation-delay: -2s; }   /* Top-right (Django) */
-.bubble3 { top: 150px; left: 4%;   --rot: -7deg; animation-delay: -1s; }   /* Mid-left (React) */
-.bubble4 { top: 130px; left: 42%;  --rot: 6deg;  animation-delay: -3s; }   /* Center (SHAP) */
-.bubble5 { top: 225px; right: 4%;  --rot: 7deg;  animation-delay: -2s; }   /* Bottom-right (Explainable AI) */
-.bubble6 { top: 245px; left: 18%;  --rot: 6deg;  animation-delay: -1.5s; } /* Bottom-left (MySQL) */
+
+.bubble1 { top: 45px;  left: 16%;  --rot: -6deg; animation-delay: -.5s; } 
+.bubble2 { top: 50px;  right: 8%;  --rot: 7deg;  animation-delay: -2s; }   
+.bubble3 { top: 150px; left: 4%;   --rot: -7deg; animation-delay: -1s; }   
+.bubble4 { top: 130px; left: 42%;  --rot: 6deg;  animation-delay: -3s; }   
+.bubble5 { top: 225px; right: 4%;  --rot: 7deg;  animation-delay: -2s; }   
+.bubble6 { top: 245px; left: 15%;  --rot: 6deg;  animation-delay: -1.5s; } 
 .bubble7 { top: 12px;    left: 52%;  --rot: -4deg; animation-delay: -3s; }
-.bubble8 { bottom: 30px; right: 34%; --rot: -5deg; animation-delay: -2.5s; }
-.bubble9 { bottom: 25px; left: 5%;   --rot: 5deg;  animation-delay: -4s; }
+.bubble8 { bottom: 25px; left: 5%;   --rot: 5deg;  animation-delay: -4s; }
 
 
 .spark {
