@@ -19,11 +19,12 @@ document.querySelectorAll(".reveal").forEach(el => {
 });
 
 
+
 // =====================================
 // 2. MOBILE NAVIGATION
 // =====================================
 
-const menuButton = document.querySelector(".menu-toggle");
+const menuButton = document.querySelector(".menu-btn");
 const navLinks = document.querySelector(".nav-links");
 
 if (menuButton && navLinks) {
@@ -33,7 +34,7 @@ if (menuButton && navLinks) {
         const open = navLinks.classList.toggle("open");
 
         menuButton.setAttribute("aria-expanded", String(open));
-        menuButton.textContent = open ? "×" : "☰";
+        menuButton.innerHTML = open ? "&times;" : "&#9776;";
 
     });
 
@@ -44,7 +45,7 @@ if (menuButton && navLinks) {
             navLinks.classList.remove("open");
 
             menuButton.setAttribute("aria-expanded", "false");
-            menuButton.textContent = "☰";
+            menuButton.innerHTML = "&#9776;";
 
         });
 
