@@ -182,7 +182,7 @@ header {
 }
 
 .hero-contact a {
-    font-size: 10px;
+    font-size: 15px;
     border: 1px solid #b7d8cf40;
     padding: 9px 11px;
     border-radius: 8px;
@@ -695,7 +695,11 @@ footer a {
     }
 
     .resume-btn {
-        display: none;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        margin: 10px auto;
+        font-size: 12px;
     }
 
     .hero {
@@ -774,5 +778,13 @@ footer a {
         opacity: 1;
         transform: none;
         animation: none;
+    }
+}
+
+@media (max-width: 700px) {
+    .resume-btn {
+        display: inline-flex;
+        padding: 12px 18px;
+        width: fit-content;
     }
 }
